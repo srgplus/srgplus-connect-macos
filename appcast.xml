@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.4 (202611291136)</title>
+      <pubDate>Sun, 29 Nov 2026 11:39:53 +0000</pubDate>
+      <sparkle:version>202611291136</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Connectors like a directory**: sections on the left that stay in place, three Featured apps, the apps of this Mac, See all.
+- **New apps**: Zapier, Klaviyo, Vercel, Replit, Lovable, Google Sheets and Google Docs.
+- **What an agent may do, in plain words**: See, Create, Edit, Send and post, Delete and Money, each Allow, Ask or Deny. Money always asks.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="FqnGEvUa5gN0Eb2Nc/BjrF0LE5UT/IT2DLJ6OSz8AQAAolfjB8+1MiYeoOQVpurWIKM9G+Bq6tQQjx39ih1mDw==" length="16280433" />
+    </item>
+    <item>
       <title>0.1.4 (202611281046)</title>
       <pubDate>Sat, 28 Nov 2026 10:50:01 +0000</pubDate>
       <sparkle:version>202611281046</sparkle:version>
