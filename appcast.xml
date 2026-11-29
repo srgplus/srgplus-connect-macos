@@ -6,6 +6,17 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.4 (202611292142)</title>
+      <pubDate>Sun, 29 Nov 2026 21:46:00 +0000</pubDate>
+      <sparkle:version>202611292142</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Share your agent with a client:** Partners › Share… now has an Agents section for an agency. The client sees the agent with its face and gives it logins in SRG+ Key; you keep its settings and can stop sharing at any time.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="yq++2SoHlv7j9IBUVcCfD7NtyUq5NEH2tT3yozc1ZP8N4xveZEXw5mWTNv/YWB17V8kIxZUE1hQ4wWw/9XACBw==" length="16554843" />
+    </item>
+    <item>
       <title>0.1.4 (202611292030)</title>
       <pubDate>Sun, 29 Nov 2026 20:33:26 +0000</pubDate>
       <sparkle:version>202611292030</sparkle:version>
