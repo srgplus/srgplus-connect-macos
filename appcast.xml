@@ -6,6 +6,17 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.4 (202611292019)</title>
+      <pubDate>Sun, 29 Nov 2026 20:23:18 +0000</pubDate>
+      <sparkle:version>202611292019</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Partners show real icons:** every shared app, SRG+ Key, a connector (Stripe's logo), a social account and a brand shows its own picture.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="Muj1AesmKClALuYANDxeUxBpdtw3qjCA3C6Sa6SL8CD1xOCVhoPhUfDCMCmtG0dWRUFQ1CEELldSA5uVfxqsAA==" length="16536706" />
+    </item>
+    <item>
       <title>0.1.4 (202611291945)</title>
       <pubDate>Sun, 29 Nov 2026 19:49:06 +0000</pubDate>
       <sparkle:version>202611291945</sparkle:version>
