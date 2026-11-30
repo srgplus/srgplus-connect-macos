@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202611302322)</title>
+      <pubDate>Mon, 30 Nov 2026 23:25:40 +0000</pubDate>
+      <sparkle:version>202611302322</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **AI Apps: SRG+ Create credits.** Each AI app (Claude, ChatGPT, Grok and others) shows what it spent today. The Owner and Admins set its day limit and the run above which it asks first, or go back to the defaults.
+- Signed in with no workspace yet? Make your own from the welcome screen.
+- Starting or approving a run asks once before your data goes to an AI agent.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="WZbZwpV7SEKg9tqljOzMWbwaOOPAAfPrDXA6K6HCl/olhcIx3h6Rm5B15JK3ACh/tHW65mWIzU4ILUKti+v8Bg==" length="16654118" />
+    </item>
+    <item>
       <title>0.1.4 (202611292142)</title>
       <pubDate>Sun, 29 Nov 2026 21:46:00 +0000</pubDate>
       <sparkle:version>202611292142</sparkle:version>
