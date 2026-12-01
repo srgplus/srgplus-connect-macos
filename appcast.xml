@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612010612)</title>
+      <pubDate>Tue, 01 Dec 2026 06:15:49 +0000</pubDate>
+      <sparkle:version>202612010612</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Routines: the list is now grouped by what starts them (a schedule, an event, a pulse, a webhook, or by hand).
+- New routine: the + button asks "What starts it?" first.
+- New forms for Pulse and Webhook routines.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="TRKYtKTsySOAyWFovGQ5gxedbNI67//3PP78QBm7RPCcZ64PYeRwknPmjETXlz5zoMDxCarax6hBF6LmyhZvAg==" length="16805022" />
+    </item>
+    <item>
       <title>1.0 (202611302322)</title>
       <pubDate>Mon, 30 Nov 2026 23:25:40 +0000</pubDate>
       <sparkle:version>202611302322</sparkle:version>
