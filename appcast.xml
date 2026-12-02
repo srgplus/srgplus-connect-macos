@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612022221)</title>
+      <pubDate>Wed, 02 Dec 2026 22:26:05 +0000</pubDate>
+      <sparkle:version>202612022221</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Connectors: Stripe · Purchases now sits under Off until a Stripe account is connected, and shows Stripe's logo.
+- Google, Gmail and Messages show their own icons in every workspace, a client's too.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="BdqXlCzTRLcnnmTvwdN3wY3WOOBTr+5EpOspi5z7HnLl3SFV+F2rX+FtUjnOoEYLpmgJXn5mOAK0EHzHmTRYAg==" length="16810060" />
+    </item>
+    <item>
       <title>1.0 (202612020915)</title>
       <pubDate>Wed, 02 Dec 2026 09:19:32 +0000</pubDate>
       <sparkle:version>202612020915</sparkle:version>
