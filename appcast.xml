@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612030948)</title>
+      <pubDate>Thu, 03 Dec 2026 09:52:52 +0000</pubDate>
+      <sparkle:version>202612030948</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Faster start: the app opens right away on what you saw last time, and fresh data follows a moment later.
+- While the very first load runs, a calm animated screen shows instead of a spinner.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="gZAL/KBD2KAxRI2db7fOTcgF2s8kdF7KowBkK/Ho265e76PUqwy839S9XdY58hBK2TsEAKRL212yIzsO2mBIDA==" length="17716598" />
+    </item>
+    <item>
       <title>1.0 (202612030657)</title>
       <pubDate>Thu, 03 Dec 2026 07:01:09 +0000</pubDate>
       <sparkle:version>202612030657</sparkle:version>
