@@ -6,6 +6,17 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612041020)</title>
+      <pubDate>Fri, 04 Dec 2026 10:24:01 +0000</pubDate>
+      <sparkle:version>202612041020</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+**Stats**: every number of your company in one place. The Company page, your own pages, a statistic open with its chart, two compared, and Add a Statistic.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="S5EhPhBu82chjgSIwAg3jwBbyVwdU6nLH/hHwnteThODGyJKEguxb3KBDW07qhNaCQw95JPmGCqeLAx9JQiRAg==" length="18941832" />
+    </item>
+    <item>
       <title>1.0 (202612030948)</title>
       <pubDate>Thu, 03 Dec 2026 09:52:52 +0000</pubDate>
       <sparkle:version>202612030948</sparkle:version>
