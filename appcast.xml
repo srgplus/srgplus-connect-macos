@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612050134)</title>
+      <pubDate>Sat, 05 Dec 2026 01:37:44 +0000</pubDate>
+      <sparkle:version>202612050134</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Subscribe buys for your workspace.** Pick a plan in Settings › Subscription › See Plans and Stripe asks only how to pay: your email, users and members are already filled in.
+- **No extra step.** Once it's paid, the plan shows in Subscription by itself.
+- Links to Stats open the app.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="UPf7mpUxK3EG7yG3CPhA9BWYBUtHAWuh/rcTn/Q9C8x01IW2h7xpvIcuEO8UypMvEcYSSRyKkfQX6ZQHqr4UBQ==" length="19017904" />
+    </item>
+    <item>
       <title>1.0 (202612041020)</title>
       <pubDate>Fri, 04 Dec 2026 10:24:01 +0000</pubDate>
       <sparkle:version>202612041020</sparkle:version>
