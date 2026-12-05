@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612050753)</title>
+      <pubDate>Sat, 05 Dec 2026 07:57:06 +0000</pubDate>
+      <sparkle:version>202612050753</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Much lighter when you're not using it.** The Org Board's moving dots no longer keep your Mac busy: the app now sits near 0% CPU while it waits, even with the board open.
+- The sign-in page's moving background holds still while the window is in the background.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="0qd+o/FenzsmmHwvIkHKNoCK6Sb+ts/KsuHaJvsOVsgg7Fi95fJkWQFghT5Jpff0k811sRwqt9XOUktuXluaCw==" length="19014375" />
+    </item>
+    <item>
       <title>1.0 (202612050134)</title>
       <pubDate>Sat, 05 Dec 2026 01:37:44 +0000</pubDate>
       <sparkle:version>202612050134</sparkle:version>
