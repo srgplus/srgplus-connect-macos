@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612080725)</title>
+      <pubDate>Tue, 08 Dec 2026 07:31:42 +0000</pubDate>
+      <sparkle:version>202612080725</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A house workspace chooses an SRG+ One plan in Subscription at its house price (90% off), and keeps its house plan.
+- Agent Credits in Subscription: the balance, Buy Credits from $10 to $100, and Auto Top-Up.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="gevgbILnqnZYmaiiBGJxq+NavC4HieAx/O4dLNgqDoJbHB5JS55X8Y2/Zbq7pb06KPJJ9Pyz2F7v7prM8JE+BA==" length="19398697" />
+    </item>
+    <item>
       <title>1.0 (202612080405)</title>
       <pubDate>Tue, 08 Dec 2026 04:10:56 +0000</pubDate>
       <sparkle:version>202612080405</sparkle:version>
