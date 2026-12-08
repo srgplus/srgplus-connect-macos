@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612080945)</title>
+      <pubDate>Tue, 08 Dec 2026 09:49:01 +0000</pubDate>
+      <sparkle:version>202612080945</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Links to SRG+ apps (Teams, CRM, Docs, Connect, SRG+) now open in the app when it is installed, instead of the browser.
+- A link to SRG+ Connect from Mail, Messages, Safari or SRG+ opens SRG+ Connect.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="aYbyhxe/fqL/sNvc8r3YqocU51kS5dZrNfeXWTsMVfhJF+Cps2TmtCp0/UwMs+6dYYFNHg3BfDi8UoephiUsBg==" length="19436622" />
+    </item>
+    <item>
       <title>1.0 (202612080725)</title>
       <pubDate>Tue, 08 Dec 2026 07:31:42 +0000</pubDate>
       <sparkle:version>202612080725</sparkle:version>
