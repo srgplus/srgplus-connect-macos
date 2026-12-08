@@ -6,6 +6,20 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612080405)</title>
+      <pubDate>Tue, 08 Dec 2026 04:10:56 +0000</pubDate>
+      <sparkle:version>202612080405</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+**Gemini in AI Apps.** People who connect SRG+ from the Gemini app now show under Gemini, with its logo, instead of Other apps.
+
+- Agents can work in a client's whole workspace when the client shares it, and ask before a change there.
+- AI Providers keep several keys per provider.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="e16UIZb0jtFZ+vZqzf73BA7ROh2dYbbdMzo9sFD8WgpKiuHgW/3JvYIRjBcviUofjbtOIzTTtDL0ORfhHPdeAQ==" length="19318143" />
+    </item>
+    <item>
       <title>1.0 (202612051110)</title>
       <pubDate>Sat, 05 Dec 2026 11:14:22 +0000</pubDate>
       <sparkle:version>202612051110</sparkle:version>
