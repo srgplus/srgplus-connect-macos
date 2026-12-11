@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612110104)</title>
+      <pubDate>Fri, 11 Dec 2026 01:09:48 +0000</pubDate>
+      <sparkle:version>202612110104</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- An Admin now switches their own apps on and off in People, as the Owner does. Only the Owner's row stays the Owner's.
+- The SRG+ Finance switch in People now opens SRG+ Finance for that person.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="/ydjdevHAxbxjEVdRXt+13NFlruLjAeMZ0iEuu0oq0H/voUgf9SNS6/Fk0yvye0klkOPm15q+J2DmIMdnRuLDA==" length="19808690" />
+    </item>
+    <item>
       <title>1.0 (202612100343)</title>
       <pubDate>Thu, 10 Dec 2026 03:47:19 +0000</pubDate>
       <sparkle:version>202612100343</sparkle:version>
