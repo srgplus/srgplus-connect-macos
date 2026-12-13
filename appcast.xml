@@ -6,6 +6,20 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612131108)</title>
+      <pubDate>Sun, 13 Dec 2026 11:13:19 +0000</pubDate>
+      <sparkle:version>202612131108</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- SRG+ Computer Use 1.4 comes inside: an agent you allow can now work on this Mac's screen (see, click, type) and run commands or Claude Code as a separate macOS user, «SRG+ Agent». Everything is off until you turn it on, risky steps wait for your Approve, and Stop ends it at once.
+- Partners shows each agent's key and when a shared app is off.
+- An Admin can now do everything the Owner does, except change the Owner.
+- A small "Are you enjoying SRG+ Connect?" question after good moments, and a Rate row.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="z+lovGa4ZHU9fDmlgaQmKsmS2s3coBZ/kMfyrCKpkA5iHBJ/H+wJdsMwJPizBnnrAaVwwybXAjAEY7/Q8FnMDA==" length="21746893" />
+    </item>
+    <item>
       <title>1.0 (202612110104)</title>
       <pubDate>Fri, 11 Dec 2026 01:09:48 +0000</pubDate>
       <sparkle:version>202612110104</sparkle:version>
