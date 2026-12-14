@@ -6,6 +6,17 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612141044)</title>
+      <pubDate>Mon, 14 Dec 2026 10:47:58 +0000</pubDate>
+      <sparkle:version>202612141044</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Share an Org Board by a link.** Open the Org Board, choose Share, then Share by Link. Anyone with the link can open the board in a browser, with no sign-in. The page is read only and search engines do not list it. Choose what it shows (who holds each post, photos, post codes, final products, statistics), turn the link off, or make a new one.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="u4Kki4sv8DgsUxpMQU+xiPYOFGVNy4IaiTzkGGZn2T2WJpopVKBlsye7E1YA8y7V+TTh6v+Rj5Zh7ASBTHh0Bw==" length="22348017" />
+    </item>
+    <item>
       <title>1.0 (202612141005)</title>
       <pubDate>Mon, 14 Dec 2026 10:10:35 +0000</pubDate>
       <sparkle:version>202612141005</sparkle:version>
