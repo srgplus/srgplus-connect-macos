@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612141005)</title>
+      <pubDate>Mon, 14 Dec 2026 10:10:35 +0000</pubDate>
+      <sparkle:version>202612141005</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Org Board:** every new workspace starts with its own board. The Founder post holds the Owner and the main agent; change it with «Change main agent…» on the Founder post. Other agents get their own post under Founder.
+- **Agents' work** shows the client it is for.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="qNCduKd2e995IHIzpASfKBO9PyEEiEGmVU4X3s9RCHY2sT8F2E4oktnFwstaFgjTMhB4lptlWc7RSzdAN1NoAg==" length="22243977" />
+    </item>
+    <item>
       <title>1.0 (202612140908)</title>
       <pubDate>Mon, 14 Dec 2026 09:23:53 +0000</pubDate>
       <sparkle:version>202612140908</sparkle:version>
