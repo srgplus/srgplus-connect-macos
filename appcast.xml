@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612201853)</title>
+      <pubDate>Sun, 20 Dec 2026 18:57:36 +0000</pubDate>
+      <sparkle:version>202612201853</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- SRG+ Computer Use 1.6 is inside this version: you can allow an agent to work on your Mac from your phone, in the SRG+ chat.
+- The Computer Use window fits small screens, and each agent shows its own face.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="aFeN5epEExwf9QE35WkqkKyvj+ogWsp3v8gHzXKYVtcGApdUfpCT0s90hXpTmI2PIpnnHgb/ht5TVyveBle1Dg==" length="22546627" />
+    </item>
+    <item>
       <title>1.0 (202612162116)</title>
       <pubDate>Wed, 16 Dec 2026 21:21:30 +0000</pubDate>
       <sparkle:version>202612162116</sparkle:version>
