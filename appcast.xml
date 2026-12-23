@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612230901)</title>
+      <pubDate>Wed, 23 Dec 2026 09:05:40 +0000</pubDate>
+      <sparkle:version>202612230901</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A link to one statistic opens that statistic on the Org Board, not only the Stats section.
+- AI Apps, Claude Code: a new Routine block. Choose the routine's key from SRG+ Key once, and all of its repos use it.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="T7AeK+CVskL+v/1cw9Nq31BCCrNVVONC3CgFNHFKpv8P3XNZhXF8jp79in6RljTxgrHKUx1NBonmAuAJc3ZKDw==" length="23043072" />
+    </item>
+    <item>
       <title>1.0 (202612230100)</title>
       <pubDate>Wed, 23 Dec 2026 01:05:23 +0000</pubDate>
       <sparkle:version>202612230100</sparkle:version>
