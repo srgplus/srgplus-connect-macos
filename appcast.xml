@@ -12,6 +12,13 @@
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
+**SRG+ Computer Use now updates together with SRG+ Connect**
+
+- The newest SRG+ Computer Use takes over by itself after an update, also when an older copy sits in Applications. The older one goes to the Trash.
+- It waits until no agent is working on your Mac and nothing waits for your Approve. The first time this can take a little over 11 quiet minutes.
+- Your macOS permissions, your agents and the connection to your workspace stay as they are.
+- If your Mac does not let the older copy be replaced, SRG+ Computer Use says so and shows it in Finder.
+
 **A new page in Stats for the SRG+ team**
 
 - Stats has one more page for SRG+'s own workspace. In every other workspace the app looks and works as before.
