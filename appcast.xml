@@ -6,6 +6,21 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612301925)</title>
+      <pubDate>Wed, 30 Dec 2026 19:29:26 +0000</pubDate>
+      <sparkle:version>202612301925</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+**Read the whole task before you approve it**
+
+- When an agent asks to start Claude Code on your Mac, the Approve card in SRG+ Chat now has the whole task. Before, it had only the first 300 characters.
+- Your Approve counts only for the text you read. If the task, the folder or the time changes, the agent has to ask again.
+- Hidden characters and long runs of empty lines are taken out, so nothing can sit out of sight.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="IdIjnwzBQp7iT8s9qItf+cEhyu2R5mww/nLA5COpCbS2SXqDNjFvDoGgiNBStPUSRDb2HvwhTbizX7jbpT29CA==" length="24561827" />
+    </item>
+    <item>
       <title>1.0 (202612301323)</title>
       <pubDate>Wed, 30 Dec 2026 13:27:26 +0000</pubDate>
       <sparkle:version>202612301323</sparkle:version>
