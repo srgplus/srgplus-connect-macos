@@ -6,6 +6,22 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612302215)</title>
+      <pubDate>Wed, 30 Dec 2026 22:19:15 +0000</pubDate>
+      <sparkle:version>202612302215</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+**SRG+ Computer Use now updates together with SRG+ Connect**
+
+- The newest SRG+ Computer Use takes over by itself after an update, also when an older copy sits in Applications. The older one goes to the Trash.
+- It waits until no agent is working on your Mac and nothing waits for your Approve. The first time this can take a little over 11 quiet minutes.
+- Your macOS permissions, your agents and the connection to your workspace stay as they are.
+- If your Mac does not let the older copy be replaced, SRG+ Computer Use says so and shows it in Finder.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="4jDkO5e6t3aatWg5ihgxt3uJGO8p4xcMAJK/WEpzgq0Q2XUXNyc/wB9sCjZ/DXqcRZpWOA2TbvEo30J8/d4NBg==" length="24788044" />
+    </item>
+    <item>
       <title>1.0 (202612301925)</title>
       <pubDate>Wed, 30 Dec 2026 19:29:26 +0000</pubDate>
       <sparkle:version>202612301925</sparkle:version>
