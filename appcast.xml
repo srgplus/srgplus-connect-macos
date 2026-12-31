@@ -6,6 +6,25 @@
     <description>Updates of SRG+ Connect for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612310239)</title>
+      <pubDate>Thu, 31 Dec 2026 02:44:04 +0000</pubDate>
+      <sparkle:version>202612310239</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+**Agents on your Mac now move like a person**
+
+- An agent's pointer glides to what it presses, shows each click, and says beside it what the agent is doing.
+- Text appears letter by letter, and an agent can move or resize a window.
+- An agent can send several steps at once, so its work goes faster. Your Mac still checks every single step, and Stop works between them.
+- The sign with Stop is smaller. Drag it anywhere, it remembers its place.
+- «Reduce motion» in macOS turns the movement off.
+
+SRG+ Computer Use updates by itself when no agent is working on your Mac.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-connect-macos/releases/latest/download/SRG-Plus-Connect.dmg" type="application/octet-stream" sparkle:edSignature="G7paR85QnrzlsYxUE26r8GnC6Y9TFeaX71Hdsme/rsr6OQ7I6tMu359hzp/oxRLkgVYRPunZll5igmlqn6Z7Bg==" length="25163130" />
+    </item>
+    <item>
       <title>1.0 (202612302223)</title>
       <pubDate>Wed, 30 Dec 2026 22:26:48 +0000</pubDate>
       <sparkle:version>202612302223</sparkle:version>
